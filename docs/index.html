@@ -26,6 +26,10 @@
   esp-web-install-button { display:block; margin-top:16px; }
   esp-web-install-button button, .btn { font:inherit; font-weight:700; font-size:18px; background:var(--text); color:#000; border:0; border-radius:999px; padding:16px 34px; cursor:pointer; }
   .warn { color:#ffb27a; }
+  .ver { display:inline-block; font-family:"Inter"; font-weight:600; font-size:14px; color:#000; background:var(--brown); border-radius:999px; padding:4px 14px; margin-bottom:24px; }
+  .notice { border:1px solid #6b4a2a; background:#21180f; border-radius:14px; padding:14px 16px; margin-top:14px; color:#ffd2a8; }
+  .notice b { color:#ffb27a; }
+  .dl { display:inline-block; margin:12px 0 0 8px; font-weight:700; text-decoration:none; background:var(--line); color:var(--text); border-radius:999px; padding:10px 20px; }
   a { color:var(--blue); }
   ul.feat { margin:0; padding-inline-start:20px; color:var(--sub); }
   ul.feat li { margin:4px 0; }
@@ -39,6 +43,7 @@
   </div>
   <h1>xBloom Panel</h1>
   <p class="lead">شاشة لمس لمكينة xBloom Studio · تثبيت بضغطة زر<br><span class="en">Touchscreen for the xBloom Studio · one-click install</span></p>
+  <div class="ver">الإصدار 3.3.2.1 · Version 3.3.2.1</div>
 
   <div class="card step"><div class="num">1</div><div>
     <h2>الشاشة المطلوبة</h2>
@@ -72,6 +77,22 @@
     <p>الإعدادات ← Wi-Fi، ثم الإعدادات ← حساب xBloom وسجّل بإيميلك. شغّل المكينة وتتصل بالبلوتوث لحالها.</p>
   </div></div>
 
+  <div class="card step"><div class="num" style="background:#3f9bff">↻</div><div>
+    <h2>تحديث شاشة شغّالة عليها البرنامج</h2>
+    <p>إذا شاشتك عليها xBloom Panel من قبل، تقدر تحدّثها بالواي فاي بدون كيبل وإعداداتك تبقى:</p>
+    <ol class="feat" style="margin-top:8px">
+      <li>حمّل <b>ملف التحديث</b> من الزر تحت.</li>
+      <li>على الشاشة: الإعدادات ← تحديث البرنامج.</li>
+      <li>من جوالك أو الكمبيوتر (على نفس شبكة الواي فاي) افتح:<br>
+        <a href="http://xbloom-panel.local" style="font-family:Inter;font-weight:700;direction:ltr;display:inline-block">http://xbloom-panel.local</a><br>
+        <span style="font-size:14px">ما فتح؟ استخدم الرقم اللي يطلع على الشاشة، مثل http://192.168.x.x</span></li>
+      <li>اختر ملف التحديث واضغط <b>Install update</b>، وانتظر لين تعيد الشاشة التشغيل.</li>
+    </ol>
+    <a class="dl" href="https://github.com/Mesh-one/Xbloom-panel/raw/main/firmware/xbloom-panel-3.3.2.1-update.bin">ملف التحديث (واي فاي) · update.bin</a>
+    <a class="dl" href="https://github.com/Mesh-one/Xbloom-panel/raw/main/firmware/xbloom-panel-3.3.2.1-full.bin">الملف الكامل (USB) · full.bin</a>
+    <div class="notice"><b>⚠️ تنبيه:</b> ملف التحديث يشتغل فقط على شاشة مثبّت عليها xBloom Panel. إذا الشاشة جديدة أو عليها برنامج Elecrow الأصلي، ما راح تلقى خيار «تحديث البرنامج»، لازم تثبّت أول مرة بزر <b>تثبيت</b> في الخطوة ٣ بالكيبل.<br>
+      <span class="en" style="color:#d9b08a;display:block;margin-top:6px">The Wi-Fi update only works on a screen that already runs xBloom Panel. New screen? Use the Install button in step 3 first.</span></div>
+  </div></div>
   <div class="card">
     <h2 style="margin-top:0">المميزات</h2>
     <ul class="feat">
@@ -82,6 +103,8 @@
       <li>ساعة نقطية تختار لونها، وتختار متى تنطفي الشاشة</li>
       <li>زر مزامنة الوصفات في الإعدادات</li>
       <li>تحديثات عن طريق الواي فاي</li>
+      <li>جديد: واجهة بالعربي (الإعدادات ← اللغة)، وكيبورد عربي لأسماء الوصفات</li>
+      <li>جديد: الشاشة ما تخفت تدريجياً، تبقى شغّالة لين تنطفي</li>
     </ul>
   </div>
 
